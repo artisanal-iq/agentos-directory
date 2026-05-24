@@ -1,0 +1,15 @@
+# Blueprint content directory
+# Each blueprint is an MDX file with frontmatter:
+# ---
+# slug: "example-workflow"
+# title: "Example Workflow"
+# description: "..."
+# category: "agency"
+# vertical: "marketing"
+# difficulty: "beginner"
+# tools: ["ChatGPT", "Make"]
+# estimatedTime: "2 hours"
+# outcomes: ["Save 5 hrs/week"]
+# publishedAt: "2026-06-01"
+# featured: false
+# ---
